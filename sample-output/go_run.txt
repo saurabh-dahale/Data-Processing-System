@@ -1,0 +1,22 @@
+02:28:40.901  INFO   main       starting with 24 tasks and 4 workers, writing to results_go.txt
+02:28:40.901  INFO   main       24 tasks queued, 3 of them deliberately empty
+02:28:40.901  INFO   worker-4   started
+02:28:40.901  INFO   worker-1   started
+02:28:40.901  INFO   worker-2   started
+02:28:40.901  INFO   worker-3   started
+02:28:40.988  WARN   worker-1   rejected Task#7: empty payload in Task#7, cannot be processed
+02:28:41.068  ERROR  worker-3   could not write to the results file: simulated disk error writing record 11. The record is kept in memory and the run continues.
+02:28:41.105  WARN   worker-2   rejected Task#14: empty payload in Task#14, cannot be processed
+02:28:41.149  WARN   worker-3   rejected Task#21: empty payload in Task#21, cannot be processed
+02:28:41.189  INFO   worker-4   finished, 5 processed, 0 rejected
+02:28:41.194  INFO   worker-3   finished, 7 processed, 1 rejected
+02:28:41.213  INFO   worker-1   finished, 5 processed, 1 rejected
+02:28:41.248  INFO   worker-2   finished, 4 processed, 1 rejected
+02:28:41.248  INFO   main       ------------------------------------------------
+02:28:41.248  INFO   main       worker-1  processed  5, rejected 1
+02:28:41.248  INFO   main       worker-2  processed  4, rejected 1
+02:28:41.248  INFO   main       worker-3  processed  7, rejected 1
+02:28:41.248  INFO   main       worker-4  processed  5, rejected 0
+02:28:41.248  INFO   main       24 tasks, 21 processed, 3 rejected, 1 write failures, 347 ms
+02:28:41.248  INFO   main       accounting checks out: every task handled exactly once
+02:28:41.248  INFO   main       results written to /home/claude/dps/go/results_go.txt

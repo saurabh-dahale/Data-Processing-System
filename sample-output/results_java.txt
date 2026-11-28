@@ -1,0 +1,20 @@
+worker-4  Task#4   words=6   checksum=0x6C51  gateway sync complete records 128 seq=4
+worker-2  Task#2   words=6   checksum=0xE3BF  gateway heartbeat ok latency 32ms seq=2
+worker-2  Task#6   words=7   checksum=0xD61A  sensor beta pressure 1013 altitude 112 seq=6
+worker-1  Task#1   words=7   checksum=0xD615  sensor beta pressure 1013 altitude 112 seq=1
+worker-4  Task#5   words=7   checksum=0x8121  sensor alpha temperature 21.4 humidity 48 seq=5
+worker-3  Task#3   words=7   checksum=0xE55E  sensor gamma vibration 0.07 axis z seq=3
+worker-3  Task#10  words=7   checksum=0xA2B3  sensor alpha temperature 21.4 humidity 48 seq=10
+worker-4  Task#9   words=6   checksum=0x6C56  gateway sync complete records 128 seq=9
+worker-3  Task#11  words=7   checksum=0xECBC  sensor beta pressure 1013 altitude 112 seq=11
+worker-1  Task#8   words=7   checksum=0xE563  sensor gamma vibration 0.07 axis z seq=8
+worker-4  Task#13  words=7   checksum=0xC657  sensor gamma vibration 0.07 axis z seq=13
+worker-1  Task#15  words=7   checksum=0xA2B8  sensor alpha temperature 21.4 humidity 48 seq=15
+worker-4  Task#18  words=7   checksum=0xC65C  sensor gamma vibration 0.07 axis z seq=18
+worker-3  Task#16  words=7   checksum=0xECC1  sensor beta pressure 1013 altitude 112 seq=16
+worker-1  Task#19  words=6   checksum=0x1DAB  gateway sync complete records 128 seq=19
+worker-2  Task#17  words=6   checksum=0x9439  gateway heartbeat ok latency 32ms seq=17
+worker-4  Task#20  words=7   checksum=0xA2D2  sensor alpha temperature 21.4 humidity 48 seq=20
+worker-2  Task#24  words=6   checksum=0x1DC5  gateway sync complete records 128 seq=24
+worker-3  Task#23  words=7   checksum=0xC676  sensor gamma vibration 0.07 axis z seq=23
+worker-1  Task#22  words=6   checksum=0x9453  gateway heartbeat ok latency 32ms seq=22

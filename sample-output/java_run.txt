@@ -1,0 +1,22 @@
+02:28:40.549  INFO   main       starting with 24 tasks and 4 workers, writing to results_java.txt
+02:28:40.568  INFO   main       24 tasks queued, 3 of them deliberately empty
+02:28:40.574  INFO   worker-1   started
+02:28:40.575  INFO   worker-2   started
+02:28:40.576  INFO   worker-3   started
+02:28:40.576  INFO   worker-4   started
+02:28:40.663  WARN   worker-2   rejected Task#7: empty payload in Task#7, cannot be processed
+02:28:40.731  WARN   worker-3   rejected Task#14: empty payload in Task#14, cannot be processed
+02:28:40.735  ERROR  worker-2   could not write to the results file: simulated disk error writing record 11. The record is kept in memory and the run continues.
+02:28:40.810  WARN   worker-3   rejected Task#21: empty payload in Task#21, cannot be processed
+02:28:40.828  INFO   worker-4   finished, 6 processed, 0 rejected
+02:28:40.845  INFO   worker-2   finished, 5 processed, 1 rejected
+02:28:40.848  INFO   worker-3   finished, 5 processed, 2 rejected
+02:28:40.849  INFO   worker-1   finished, 5 processed, 0 rejected
+02:28:40.849  INFO   main       ------------------------------------------------
+02:28:40.850  INFO   main       worker-1  processed  5, rejected 0
+02:28:40.850  INFO   main       worker-2  processed  5, rejected 1
+02:28:40.850  INFO   main       worker-3  processed  5, rejected 2
+02:28:40.850  INFO   main       worker-4  processed  6, rejected 0
+02:28:40.850  INFO   main       24 tasks, 21 processed, 3 rejected, 1 write failures, 300 ms
+02:28:40.851  INFO   main       accounting checks out: every task handled exactly once
+02:28:40.851  INFO   main       results written to /home/claude/dps/java/results_java.txt

@@ -1,0 +1,6 @@
+# build artefacts
+java/out/
+go/dps
+# run output; representative copies live in sample-output/
+java/results_java.txt
+go/results_go.txt

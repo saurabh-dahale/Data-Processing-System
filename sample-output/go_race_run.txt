@@ -1,0 +1,22 @@
+02:28:41.606  INFO   main       starting with 24 tasks and 4 workers, writing to /tmp/claude-0/rr.txt
+02:28:41.606  INFO   main       24 tasks queued, 3 of them deliberately empty
+02:28:41.606  INFO   worker-1   started
+02:28:41.606  INFO   worker-3   started
+02:28:41.607  INFO   worker-4   started
+02:28:41.607  INFO   worker-2   started
+02:28:41.721  WARN   worker-4   rejected Task#7: empty payload in Task#7, cannot be processed
+02:28:41.796  ERROR  worker-1   could not write to the results file: simulated disk error writing record 11. The record is kept in memory and the run continues.
+02:28:41.805  WARN   worker-4   rejected Task#14: empty payload in Task#14, cannot be processed
+02:28:41.918  INFO   worker-4   finished, 4 processed, 2 rejected
+02:28:41.926  WARN   worker-3   rejected Task#21: empty payload in Task#21, cannot be processed
+02:28:41.926  INFO   worker-3   finished, 5 processed, 1 rejected
+02:28:41.960  INFO   worker-1   finished, 6 processed, 0 rejected
+02:28:41.973  INFO   worker-2   finished, 6 processed, 0 rejected
+02:28:41.973  INFO   main       ------------------------------------------------
+02:28:41.973  INFO   main       worker-1  processed  6, rejected 0
+02:28:41.973  INFO   main       worker-2  processed  6, rejected 0
+02:28:41.973  INFO   main       worker-3  processed  5, rejected 1
+02:28:41.973  INFO   main       worker-4  processed  4, rejected 2
+02:28:41.973  INFO   main       24 tasks, 21 processed, 3 rejected, 1 write failures, 366 ms
+02:28:41.973  INFO   main       accounting checks out: every task handled exactly once
+02:28:41.973  INFO   main       results written to /tmp/claude-0/rr.txt
