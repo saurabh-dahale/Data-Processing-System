@@ -15,7 +15,9 @@ channels, so the two concurrency models can be compared on identical work.
 ./go/run.sh --race 100 8                         # under the race detector
 ```
 
-Java 21 and Go 1.24 were used. Neither implementation has dependencies.
+Neither implementation has dependencies. The Java source targets Java 8 so it
+builds on an older JDK, and was checked with `javac --release 8`. The Go
+screens fall back to the `golang:1.24` container when Go is not installed.
 
 ## The faults are deliberate
 

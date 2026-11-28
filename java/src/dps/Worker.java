@@ -59,7 +59,7 @@ public final class Worker implements Runnable {
         try {
             while (true) {
                 Optional<Task> next = queue.getTask();
-                if (next.isEmpty()) {
+                if (!next.isPresent()) {
                     break;          // queue closed and drained
                 }
                 Task task = next.get();

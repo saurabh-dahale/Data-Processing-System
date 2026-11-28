@@ -28,7 +28,7 @@ public final class Task {
     }
 
     public boolean isPoisoned() {
-        return payload == null || payload.isBlank();
+        return payload == null || payload.trim().isEmpty();
     }
 
     @Override

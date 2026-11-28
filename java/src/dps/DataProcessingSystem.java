@@ -2,6 +2,7 @@ package dps;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
@@ -36,7 +37,7 @@ public final class DataProcessingSystem {
     public static void main(String[] args) {
         int taskCount = args.length > 0 ? Integer.parseInt(args[0]) : 24;
         int workerCount = args.length > 1 ? Integer.parseInt(args[1]) : 4;
-        Path output = Path.of(args.length > 2 ? args[2] : "results_java.txt");
+        Path output = Paths.get(args.length > 2 ? args[2] : "results_java.txt");
 
         Logger log = new Logger();
         TaskQueue queue = new TaskQueue();

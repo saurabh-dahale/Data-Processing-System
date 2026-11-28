@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.locks.ReentrantLock;
 
@@ -79,7 +80,7 @@ public final class ResultSink implements AutoCloseable {
     public List<String> snapshot() {
         lock.lock();
         try {
-            return List.copyOf(results);
+            return Collections.unmodifiableList(new ArrayList<>(results));
         } finally {
             lock.unlock();
         }
