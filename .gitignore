@@ -7,3 +7,7 @@ go/results_go.txt
 
 # race detector scratch output
 go/race_check.txt
+
+# the submission document itself
+MSCS632_A6_Data_Processing_System.docx
+MSCS632_A6_Data_Processing_System.pdf
